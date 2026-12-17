@@ -1,5 +1,5 @@
 {
-.appVersion = "3534";
+.appVersion = "3537";
 .formatVersion = 3;
 DisplayStrings = (
 "Che/f.short ’s o’clock l’ève
@@ -44,9 +44,7 @@ closed/longs_i.liga mple
 я̀ є̀ э̀ ы̀ і̀ ё̀ /dieresis.narrow ïї̀ ю̀ ъ̀/El-cy.loclBGR/El-cy.ss02  н 
 ҙӷҷ ҙӷҷҽҿ ",
 "al-ʿArabī
-Shuʿayb    ",
-"unμμµ lᶰ/nmod.case l―–",
-"nˌˈn"
+Shuʿayb    "
 );
 axes = (
 {
@@ -140,7 +138,7 @@ wght = {
 };
 }
 );
-date = "2026-10-06 18:37:52 +0000";
+date = "2026-12-17 17:54:01 +0000";
 familyName = Cormorant;
 featurePrefixes = (
 {
@@ -395,37 +393,34 @@ tag = ccmp;
 },
 {
 automatic = 1;
-code = "lookup locl_latn_0 {
-	script latn;
-	language AZE;
-	sub i by idotaccent;
-	language CRT;
-	sub i by idotaccent;
-	language KAZ;
-	sub i by idotaccent;
-	language TAT;
-	sub i by idotaccent;
-	language TRK;
+code = "script latn;
+language AZE;
+lookup locl_latn_0 {
 	sub i by idotaccent;
 } locl_latn_0;
+language CRT;
+lookup locl_latn_0;
+language KAZ;
+lookup locl_latn_0;
+language TAT;
+lookup locl_latn_0;
+language TRK;
+lookup locl_latn_0;
 
+script latn;
+language ROM;
 lookup locl_latn_1 {
-	script latn;
-	language ROM;
-	sub Scedilla by Scommaaccent;
-	sub scedilla by scommaaccent;
-	sub Tcedilla by Tcommaaccent;
-	sub tcedilla by tcommaaccent;
-	language MOL;
 	sub Scedilla by Scommaaccent;
 	sub scedilla by scommaaccent;
 	sub Tcedilla by Tcommaaccent;
 	sub tcedilla by tcommaaccent;
 } locl_latn_1;
+language MOL;
+lookup locl_latn_1;
 
+script latn;
+language HUN;
 lookup locl_latn_2 {
-	script latn;
-	language HUN;
 	sub Aacute by Aacute.loclHUN;
 	sub Eacute by Eacute.loclHUN;
 	sub Iacute by Iacute.loclHUN;
@@ -442,18 +437,18 @@ lookup locl_latn_2 {
 	sub hungarumlaut by hungarumlaut.loclHUN;
 } locl_latn_2;
 
+script latn;
+language NLD;
 lookup locl_latn_3 {
-	script latn;
-	language NLD;
 	sub I by I.loclNLD;
 	sub J by J.loclNLD;
 	sub i by i.loclNLD;
 	sub j by j.loclNLD;
 } locl_latn_3;
 
+script latn;
+language PLK;
 lookup locl_latn_4 {
-	script latn;
-	language PLK;
 	sub Cacute by Cacute.loclPLK;
 	sub Nacute by Nacute.loclPLK;
 	sub Oacute by Oacute.loclPLK;
@@ -462,16 +457,16 @@ lookup locl_latn_4 {
 	sub acute by acute.loclPLK;
 } locl_latn_4;
 
+script latn;
+language CAT;
 lookup locl_latn_5 {
-	script latn;
-	language CAT;
 	sub  l' periodcentered' l by ldot;
 	sub  L' periodcentered' L by Ldot;
 } locl_latn_5;
 
+script cyrl;
+language BGR;
 lookup locl_cyrl_0 {
-	script cyrl;
-	language BGR;
 	sub De-cy by De-cy.loclBGR;
 	sub Ii-cy by Ii-cy.loclBGR;
 	sub Iishort-cy by Iishort-cy.loclBGR;
@@ -488,9 +483,9 @@ lookup locl_cyrl_0 {
 	sub yu-cy by yu-cy.loclBGR;
 } locl_cyrl_0;
 
+script cyrl;
+language BSH;
 lookup locl_cyrl_1 {
-	script cyrl;
-	language BSH;
 	sub Ghestroke-cy by Ghestroke-cy.loclBSH;
 	sub Zedescender-cy by Zedescender-cy.loclBSH;
 	sub Esdescender-cy by Esdescender-cy.loclBSH;
@@ -499,22 +494,26 @@ lookup locl_cyrl_1 {
 	sub descender-cy by descender-cy.loclBSH;
 } locl_cyrl_1;
 
+script cyrl;
+language CHU;
 lookup locl_cyrl_2 {
-	script cyrl;
-	language CHU;
 	sub Esdescender-cy by Esdescender-cy.loclCHU;
 	sub esdescender-cy by esdescender-cy.loclCHU;
 } locl_cyrl_2;
 
+script cyrl;
+language MKD;
 lookup locl_cyrl_3 {
-	script cyrl;
-	language MKD;
+	sub ge-cy by ge-cy.loclMKD;
 	sub gje-cy by gje-cy.loclMKD;
+	sub de-cy by de-cy.loclMKD;
+	sub pe-cy by pe-cy.loclMKD;
+	sub te-cy by te-cy.loclMKD;
 } locl_cyrl_3;
 
+script cyrl;
+language SRB;
 lookup locl_cyrl_4 {
-	script cyrl;
-	language SRB;
 	sub be-cy by be-cy.loclSRB;
 	sub ge-cy by ge-cy.loclSRB;
 	sub de-cy by de-cy.loclSRB;
@@ -99663,6 +99662,50 @@ width = 347;
 );
 },
 {
+color = 10;
+glyphname = "ge-cy.loclMKD";
+kernLeft = n;
+kernRight = n;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (155,503);
+}
+);
+layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
+shapes = (
+{
+ref = idotless;
+},
+{
+ref = _cyrillicOvertilde.supernarrow;
+}
+);
+width = 247;
+},
+{
+anchors = (
+{
+name = top;
+pos = (169,518);
+}
+);
+layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
+shapes = (
+{
+ref = idotless;
+},
+{
+ref = _cyrillicOvertilde.supernarrow;
+}
+);
+width = 247;
+}
+);
+},
+{
 glyphname = "gje-cy.loclMKD";
 layers = (
 {
@@ -99692,6 +99735,129 @@ ref = acutecomb.case.ss13;
 width = 247;
 }
 );
+},
+{
+color = 10;
+glyphname = "de-cy.loclMKD";
+kernLeft = a;
+layers = (
+{
+layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
+shapes = (
+{
+ref = g.ss03;
+}
+);
+width = 405;
+},
+{
+layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
+shapes = (
+{
+ref = g.ss03;
+}
+);
+width = 425;
+}
+);
+metricLeft = o;
+metricRight = o;
+},
+{
+color = 10;
+glyphname = "pe-cy.loclMKD";
+kernLeft = n;
+kernRight = a;
+layers = (
+{
+layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
+shapes = (
+{
+ref = "pe-cy.loclSRB";
+}
+);
+width = 462;
+},
+{
+layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
+shapes = (
+{
+ref = "pe-cy.loclSRB";
+}
+);
+width = 476;
+},
+{
+associatedMasterId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
+layerId = "B178BD67-24F3-4785-B666-3C993A064A94";
+name = "17 Dec 26 at 13:45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(161,474,o),
+(171,488,o),
+(198,488,cs),
+(249,488,o),
+(284,463,o),
+(330,463,cs),
+(353,463,o),
+(372,474,o),
+(408,520,cs),
+(411,524,o),
+(404,530,o),
+(401,527,cs),
+(389,515,o),
+(378,501,o),
+(352,501,cs),
+(302,501,o),
+(261,525,o),
+(226,525,cs),
+(192,525,o),
+(158,489,o),
+(142,468,cs),
+(139,464,o),
+(146,458,o),
+(149,461,cs)
+);
+},
+{
+ref = u;
+}
+);
+width = 462;
+}
+);
+metricLeft = u;
+metricRight = u;
+},
+{
+color = 10;
+glyphname = "te-cy.loclMKD";
+kernLeft = n;
+kernRight = a;
+layers = (
+{
+layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
+shapes = (
+{
+ref = "te-cy.loclSRB";
+}
+);
+width = 674;
+},
+{
+layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
+shapes = (
+{
+ref = "te-cy.loclSRB";
+}
+);
+width = 685;
+}
+);
+metricLeft = u;
+metricRight = u;
 },
 {
 glyphname = "be-cy.loclSRB";
@@ -102897,267 +103063,6 @@ width = 413;
 );
 metricLeft = o;
 metricRight = o;
-},
-{
-color = 10;
-export = 0;
-glyphname = "ge-cy.loclMKD";
-kernLeft = n;
-kernRight = n;
-layers = (
-{
-anchors = (
-{
-name = top;
-pos = (155,503);
-}
-);
-layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
-shapes = (
-{
-ref = idotless;
-},
-{
-ref = _cyrillicOvertilde.supernarrow;
-}
-);
-width = 247;
-},
-{
-anchors = (
-{
-name = top;
-pos = (169,518);
-}
-);
-layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-shapes = (
-{
-ref = idotless;
-},
-{
-ref = _cyrillicOvertilde.supernarrow;
-}
-);
-width = 247;
-}
-);
-},
-{
-color = 10;
-export = 0;
-glyphname = "de-cy.loclMKD";
-kernLeft = a;
-layers = (
-{
-layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
-shapes = (
-{
-ref = g.ss03;
-}
-);
-width = 405;
-},
-{
-layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-shapes = (
-{
-ref = g.ss03;
-}
-);
-width = 425;
-}
-);
-metricLeft = o;
-metricRight = o;
-},
-{
-color = 10;
-export = 0;
-glyphname = "pe-cy.loclMKD";
-kernLeft = n;
-kernRight = a;
-layers = (
-{
-layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
-shapes = (
-{
-closed = 1;
-nodes = (
-(161,474,o),
-(171,488,o),
-(198,488,cs),
-(249,488,o),
-(284,463,o),
-(330,463,cs),
-(353,463,o),
-(372,474,o),
-(408,520,cs),
-(411,524,o),
-(404,530,o),
-(401,527,cs),
-(389,515,o),
-(378,501,o),
-(352,501,cs),
-(302,501,o),
-(261,525,o),
-(226,525,cs),
-(192,525,o),
-(158,489,o),
-(142,468,cs),
-(139,464,o),
-(146,458,o),
-(149,461,cs)
-);
-},
-{
-ref = u;
-}
-);
-width = 462;
-},
-{
-layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-shapes = (
-{
-closed = 1;
-nodes = (
-(170,471,o),
-(177,481,o),
-(213,481,cs),
-(257,481,o),
-(302,456,o),
-(338,456,cs),
-(372,456,o),
-(392,471,o),
-(433,537,cs),
-(435,540,o),
-(428,546,o),
-(426,544,cs),
-(406,524,o),
-(392,517,o),
-(363,517,cs),
-(319,517,o),
-(269,542,o),
-(242,542,cs),
-(196,542,o),
-(161,490,o),
-(143,461,cs),
-(140,457,o),
-(147,451,o),
-(150,454,cs)
-);
-},
-{
-ref = u;
-}
-);
-width = 476;
-}
-);
-metricLeft = u;
-metricRight = u;
-},
-{
-color = 10;
-export = 0;
-glyphname = "te-cy.loclMKD";
-kernLeft = n;
-kernRight = a;
-layers = (
-{
-anchors = (
-{
-name = _top;
-pos = (367,386);
-}
-);
-layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
-shapes = (
-{
-closed = 1;
-nodes = (
-(153,495,o),
-(167,509,o),
-(207,509,cs),
-(336,509,o),
-(423,484,o),
-(538,484,cs),
-(568,484,o),
-(593,495,o),
-(640,542,cs),
-(642,545,o),
-(635,551,o),
-(633,549,cs),
-(615,536,o),
-(598,522,o),
-(560,522,cs),
-(430,522,o),
-(325,546,o),
-(235,546,cs),
-(192,546,o),
-(149,510,o),
-(127,489,cs),
-(125,485,o),
-(132,480,o),
-(135,482,cs)
-);
-},
-{
-pos = (2,0);
-ref = "sha-cy";
-}
-);
-width = 676;
-},
-{
-anchors = (
-{
-name = _top;
-pos = (262,358);
-}
-);
-layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-shapes = (
-{
-closed = 1;
-nodes = (
-(177,471,o),
-(187,481,o),
-(236,481,cs),
-(339,481,o),
-(441,456,o),
-(525,456,cs),
-(567,456,o),
-(592,471,o),
-(643,537,cs),
-(646,540,o),
-(639,546,o),
-(636,544,cs),
-(609,524,o),
-(589,517,o),
-(550,517,cs),
-(448,517,o),
-(329,542,o),
-(265,542,cs),
-(209,542,o),
-(166,490,o),
-(143,461,cs),
-(140,457,o),
-(147,451,o),
-(150,454,cs)
-);
-},
-{
-pos = (3,0);
-ref = "sha-cy";
-}
-);
-width = 689;
-}
-);
-metricLeft = u;
-metricRight = u;
 },
 {
 color = 10;
@@ -149164,6 +149069,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -149992,7 +149898,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -150020,16 +149930,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -150207,6 +150114,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -150356,6 +150264,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -150532,6 +150441,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -151361,6 +151272,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -152189,7 +152101,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -152217,16 +152133,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -152404,6 +152317,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -152553,6 +152467,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -152729,6 +152644,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -153557,6 +153474,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -154385,7 +154303,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -154413,16 +154335,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -154600,6 +154519,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -154749,6 +154669,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -154925,6 +154846,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -155755,6 +155678,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -156583,7 +156507,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -156611,16 +156539,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -156798,6 +156723,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -156947,6 +156873,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -157123,6 +157050,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -157953,6 +157882,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -158781,7 +158711,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -158809,16 +158743,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -158996,6 +158927,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -159145,6 +159077,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -159321,6 +159254,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -160138,6 +160073,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -160966,7 +160902,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -160994,16 +160934,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -161181,6 +161118,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -161330,6 +161268,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -161506,6 +161445,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -162179,6 +162120,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -163007,7 +162949,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -163035,16 +162981,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -163222,6 +163165,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -163371,6 +163315,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -163547,6 +163492,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -164219,6 +164166,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -165047,7 +164995,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -165075,16 +165027,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -165262,6 +165211,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -165411,6 +165361,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -165587,6 +165538,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -166261,6 +166214,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -167089,7 +167043,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -167117,16 +167075,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -167304,6 +167259,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -167453,6 +167409,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -167629,6 +167586,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -168303,6 +168262,7 @@ Uacute.loclHUN.ss01.ss13,
 Racute.short.ss02.ss13,
 Rcaron.short.ss02.ss13,
 Uacute.loclHUN.ss03.ss13,
+nmod.case,
 Iacute_J.dlig,
 Iacute_J_acutecomb,
 T_T.liga,
@@ -169131,7 +169091,11 @@ nmod,
 "zedescender-cy.loclBSH",
 "esdescender-cy.loclBSH",
 "esdescender-cy.loclCHU",
+"ge-cy.loclMKD",
 "gje-cy.loclMKD",
+"de-cy.loclMKD",
+"pe-cy.loclMKD",
+"te-cy.loclMKD",
 "be-cy.loclSRB",
 "ge-cy.loclSRB",
 "de-cy.loclSRB",
@@ -169159,16 +169123,13 @@ nmod,
 "yu-cy.loclBGR.ss02",
 "pemiddlehook-cy",
 "be-cy.loclMKD",
-"ge-cy.loclMKD",
-"de-cy.loclMKD",
-"pe-cy.loclMKD",
-"te-cy.loclMKD",
 "sha-cy.loclMKD",
 "de-cy.obsolete",
 Delta,
 Omega,
 mu,
 pi,
+Nsmallmodifier,
 zero,
 one,
 two,
@@ -169346,6 +169307,7 @@ softhyphen,
 endash,
 emdash,
 figuredash,
+horizontalbar,
 hyphentwo,
 nonbreakinghyphen,
 underscore,
@@ -169495,6 +169457,7 @@ product,
 summation,
 radical,
 partialdiff,
+micro,
 percent,
 perthousand,
 plussuperior,
@@ -169671,6 +169634,8 @@ apostrophemod,
 commaturnedmod,
 ringhalfleft,
 ringhalfright,
+verticallinelowmod,
+verticallinemod,
 "Iitail-cy",
 "iitail-cy",
 "verticalbar-cy",
@@ -170576,5 +170541,5 @@ name = vStem1;
 );
 unitsPerEm = 1000;
 versionMajor = 4;
-versionMinor = 4;
+versionMinor = 5;
 }

@@ -1,5 +1,5 @@
 {
-.appVersion = "3534";
+.appVersion = "3537";
 .formatVersion = 3;
 DisplayStrings = (
 "/one.lf/baht.lf/one.lf/hryvnia.lf/hryvnia.lf/one.lf c/euro.lf/one.lf/dollar.lf/one.lf H/one.lf/sheqel.lf H
@@ -115,7 +115,7 @@ wght = {
 };
 }
 );
-date = "2026-10-06 18:38:03 +0000";
+date = "2026-12-17 17:54:14 +0000";
 familyName = Cormorant;
 featurePrefixes = (
 {
@@ -341517,5 +341517,5 @@ name = vStem1;
 );
 unitsPerEm = 1000;
 versionMajor = 4;
-versionMinor = 4;
+versionMinor = 5;
 }
