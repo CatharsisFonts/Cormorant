@@ -23,7 +23,7 @@ Shuʿayb    ",
 "яЯъЪ 
 /ia-cy.short/ia-cy.ss02/ia-cy.ss02/ia-cy.short.ss02/h.sc/en-cy.sc/ia-cy.sc 
 /hardsign-cy.loclBGR/hardsign-cy.ss10/hardsign-cy.ss10/hardsign-cy.sc/hardsign-cy.loclBGR.sc Ъ",
-"/one.tf/figurespace/punctuationspace"
+"–—/enspace/emspace/enquad/emquad"
 );
 axes = (
 {
@@ -209140,13 +209140,14 @@ glyphname = enspace;
 layers = (
 {
 layerId = "68864C9E-53B8-40CD-B419-4EDDE40154E2";
-width = 501;
+width = 515;
 },
 {
 layerId = "54DBAB32-430E-4550-BB6B-C94C4509351E";
-width = 501;
+width = 515;
 }
 );
+metricWidth = endash;
 unicode = 8194;
 },
 {
@@ -209154,13 +209155,14 @@ glyphname = emspace;
 layers = (
 {
 layerId = "68864C9E-53B8-40CD-B419-4EDDE40154E2";
-width = 1001;
+width = 830;
 },
 {
 layerId = "54DBAB32-430E-4550-BB6B-C94C4509351E";
-width = 1001;
+width = 830;
 }
 );
+metricWidth = emdash;
 unicode = 8195;
 },
 {
@@ -209175,6 +209177,7 @@ layerId = "54DBAB32-430E-4550-BB6B-C94C4509351E";
 width = 515;
 }
 );
+metricWidth = endash;
 unicode = 8192;
 },
 {
@@ -209189,6 +209192,7 @@ layerId = "54DBAB32-430E-4550-BB6B-C94C4509351E";
 width = 830;
 }
 );
+metricWidth = emdash;
 unicode = 8193;
 },
 {

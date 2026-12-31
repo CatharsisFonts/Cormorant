@@ -45,7 +45,8 @@ closed/longs_i.liga mple
 ҙӷҷ ҙӷҷҽҿ ",
 "al-ʿArabī
 Shuʿayb    ",
-"/one.tf/figurespace/punctuationspace ."
+"/one.tf/figurespace/punctuationspace .",
+"–—/enspace/emspace/enquad/emquad"
 );
 axes = (
 {
@@ -111374,13 +111375,14 @@ glyphname = enspace;
 layers = (
 {
 layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
-width = 501;
+width = 515;
 },
 {
 layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-width = 501;
+width = 515;
 }
 );
+metricWidth = "=endash";
 unicode = 8194;
 },
 {
@@ -111388,13 +111390,14 @@ glyphname = emspace;
 layers = (
 {
 layerId = "2373B5BC-5F65-41C1-A640-5B37284EFBFD";
-width = 1001;
+width = 830;
 },
 {
 layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-width = 1001;
+width = 830;
 }
 );
+metricWidth = "=emdash";
 unicode = 8195;
 },
 {
@@ -111409,6 +111412,7 @@ layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
 width = 515;
 }
 );
+metricWidth = "=endash";
 unicode = 8192;
 },
 {
@@ -111423,6 +111427,7 @@ layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
 width = 830;
 }
 );
+metricWidth = "=emdash";
 unicode = 8193;
 },
 {
