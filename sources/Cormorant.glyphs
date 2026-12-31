@@ -20,9 +20,10 @@ pi⁃pi⁃pi⁃pi",
 "al-ʿArabī
 Shuʿayb    ",
 "ˈˌᶰ―",
-"яЯъЪ
+"яЯъЪ 
 /ia-cy.short/ia-cy.ss02/ia-cy.ss02/ia-cy.short.ss02/h.sc/en-cy.sc/ia-cy.sc 
-/hardsign-cy.loclBGR/hardsign-cy.ss10/hardsign-cy.ss10/hardsign-cy.sc/hardsign-cy.loclBGR.sc Ъ"
+/hardsign-cy.loclBGR/hardsign-cy.ss10/hardsign-cy.ss10/hardsign-cy.sc/hardsign-cy.loclBGR.sc Ъ",
+"/one.tf/figurespace/punctuationspace"
 );
 axes = (
 {
@@ -117,7 +118,7 @@ wght = {
 };
 }
 );
-date = "2026-12-28 19:31:22 +0000";
+date = "2026-12-31 21:48:52 +0000";
 familyName = Cormorant;
 featurePrefixes = (
 {
@@ -209242,7 +209243,7 @@ width = 491;
 },
 {
 layerId = "54DBAB32-430E-4550-BB6B-C94C4509351E";
-width = 234;
+width = 491;
 }
 );
 unicode = 8199;
@@ -209256,7 +209257,7 @@ width = 195;
 },
 {
 layerId = "54DBAB32-430E-4550-BB6B-C94C4509351E";
-width = 702;
+width = 207;
 }
 );
 metricWidth = period;
@@ -341605,5 +341606,5 @@ name = vStem1;
 );
 unitsPerEm = 1000;
 versionMajor = 4;
-versionMinor = 6;
+versionMinor = 7;
 }

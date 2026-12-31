@@ -44,7 +44,8 @@ closed/longs_i.liga mple
 я̀ є̀ э̀ ы̀ і̀ ё̀ /dieresis.narrow ïї̀ ю̀ ъ̀/El-cy.loclBGR/El-cy.ss02  н 
 ҙӷҷ ҙӷҷҽҿ ",
 "al-ʿArabī
-Shuʿayb    "
+Shuʿayb    ",
+"/one.tf/figurespace/punctuationspace ."
 );
 axes = (
 {
@@ -138,7 +139,7 @@ wght = {
 };
 }
 );
-date = "2026-12-28 19:31:09 +0000";
+date = "2026-12-31 21:48:45 +0000";
 familyName = Cormorant;
 featurePrefixes = (
 {
@@ -111490,7 +111491,7 @@ width = 195;
 },
 {
 layerId = "A1717557-2B81-457C-987E-D55DA76CA63F";
-width = 702;
+width = 207;
 }
 );
 metricWidth = period;
@@ -170541,5 +170542,5 @@ name = vStem1;
 );
 unitsPerEm = 1000;
 versionMajor = 4;
-versionMinor = 6;
+versionMinor = 7;
 }
